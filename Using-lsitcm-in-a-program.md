@@ -5,6 +5,8 @@ Install lsitcm as a module
 
 ### Guides [WIP]
 
+Pages
+
 - Player Control
 - Play a song
 - Metadata
