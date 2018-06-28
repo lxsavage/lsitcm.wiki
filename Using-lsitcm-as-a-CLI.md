@@ -1,5 +1,3 @@
-# Using lsitcm as a CLI
-
 ### Prerequisites
 
 - Install lsitcm as a cli.
